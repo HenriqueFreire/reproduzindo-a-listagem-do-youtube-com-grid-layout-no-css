@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube — Listagem de Vídeos com CSS Grid</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Cabeçalho superior -->
+    <header class="header">
+      <div class="header-left">
+        <button class="icon-btn" type="button" aria-label="Abrir menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+        <a href="#" class="brand" aria-label="Página inicial">
+          <span class="brand-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="#fff">
+              <polygon points="8,5 19,12 8,19" />
+            </svg>
+          </span>
+          <span class="brand-text">YouTube</span>
+        </a>
+      </div>
+
+      <form class="search-form" action="#" role="search">
+        <input type="search" placeholder="Pesquisar" aria-label="Pesquisar vídeos">
+        <button type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.2" y2="16.2" />
+          </svg>
+        </button>
+      </form>
+
+      <div class="header-right">
+        <button class="icon-btn" type="button" aria-label="Criar vídeo">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="6" width="14" height="12" rx="2" />
+            <polygon points="16,10 22,7 22,17 16,14" />
+          </svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Notificações">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+            <path d="M13.7 21a2 2 0 0 1-3.4 0" />
+          </svg>
+        </button>
+        <div class="user-avatar" title="Perfil do usuário">HF</div>
+      </div>
+    </header>
+
+    <!-- Menu lateral -->
+    <aside class="sidebar" aria-label="Navegação principal">
+      <nav class="nav-list">
+        <a href="#" class="nav-item active">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          <span>Início</span>
+        </a>
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polygon points="10,14 14,10 13,13 10,14"/></svg>
+          <span>Explorar</span>
+        </a>
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><polygon points="10,9 15,12 10,15" fill="currentColor" stroke="none"/></svg>
+          <span>Inscrições</span>
+        </a>
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>YouTube Music</span>
+        </a>
+        <hr class="nav-divider">
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.3a2 2 0 0 0 2-1.7l1.3-9a2 2 0 0 0-2-2.3H14z"/></svg>
+          <span>Vídeos que gostei</span>
+        </a>
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+          <span>Assistir mais tarde</span>
+        </a>
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><line x1="5" y1="20" x2="19" y2="20"/></svg>
+          <span>Downloads</span>
+        </a>
+        <hr class="nav-divider">
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="7" y1="4" x2="7" y2="20"/><line x1="17" y1="4" x2="17" y2="20"/></svg>
+          <span>Filmes</span>
+        </a>
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
+          <span>Aprender</span>
+        </a>
+        <a href="#" class="nav-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <span>Esportes</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Área principal com grade de vídeos -->
+    <main class="main-content">
+      <div class="videos-grid">
+        <article class="video-card">
+          <div class="thumb thumb-1"><span class="thumb-label">CSS Grid</span><span class="duration">18:42</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">DI</div>
+            <div class="video-meta">
+              <h3>Geração Tech Unimed — BH | Ciência de Dados</h3>
+              <p class="channel-name">DIO</p>
+              <p class="video-stats">2,1 mil visualizações • Transmitido há 2 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-2"><span class="thumb-label">Scrum Talks</span><span class="duration">24:10</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">DI</div>
+            <div class="video-meta">
+              <h3>Scrum Talks — Agilidade na Prática</h3>
+              <p class="channel-name">DIO</p>
+              <p class="video-stats">1,6 mil visualizações • Transmitido há 3 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-3"><span class="thumb-label">Machine Learning</span><span class="duration">32:05</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">DI</div>
+            <div class="video-meta">
+              <h3>Machine Learning Avançado — Fast Track</h3>
+              <p class="channel-name">DIO</p>
+              <p class="video-stats">1,7 mil visualizações • Transmitido há 4 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-4"><span class="thumb-label">Project Planning</span><span class="duration">15:28</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">DI</div>
+            <div class="video-meta">
+              <h3>Global Skills #2 — Project Planning</h3>
+              <p class="channel-name">DIO</p>
+              <p class="video-stats">971 visualizações • Transmitido há 5 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-5"><span class="thumb-label">Python Zero</span><span class="duration">41:15</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">DI</div>
+            <div class="video-meta">
+              <h3>Como Aprender a Programar Python do Zero</h3>
+              <p class="channel-name">DIO</p>
+              <p class="video-stats">711 visualizações • Transmitido há 2 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-6"><span class="thumb-label">Grid Areas</span><span class="duration">12:54</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">CW</div>
+            <div class="video-meta">
+              <h3>Dominando grid-template-areas no CSS</h3>
+              <p class="channel-name">CSS Web Dev</p>
+              <p class="video-stats">3,4 mil visualizações • Há 1 semana</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-7"><span class="thumb-label">Auto-Fit</span><span class="duration">14:09</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">CW</div>
+            <div class="video-meta">
+              <h3>Grades Responsivas com repeat(auto-fit, minmax())</h3>
+              <p class="channel-name">CSS Web Dev</p>
+              <p class="video-stats">4,8 mil visualizações • Há 2 semanas</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-8"><span class="thumb-label">Flex + Grid</span><span class="duration">21:33</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">FE</div>
+            <div class="video-meta">
+              <h3>Quando usar Flexbox vs CSS Grid em Projetos Reais</h3>
+              <p class="channel-name">Front-End Lab</p>
+              <p class="video-stats">9,2 mil visualizações • Há 3 semanas</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-9"><span class="thumb-label">HTML5</span><span class="duration">19:00</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">FE</div>
+            <div class="video-meta">
+              <h3>HTML Semântico e Acessibilidade na Prática</h3>
+              <p class="channel-name">Front-End Lab</p>
+              <p class="video-stats">5,5 mil visualizações • Há 1 mês</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-10"><span class="thumb-label">DevTools</span><span class="duration">10:47</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">UI</div>
+            <div class="video-meta">
+              <h3>Inspecionando Linhas e Áreas no Grid Inspector</h3>
+              <p class="channel-name">UI Masters</p>
+              <p class="video-stats">2,9 mil visualizações • Há 1 mês</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-11"><span class="thumb-label">Shorthands</span><span class="duration">11:20</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">UI</div>
+            <div class="video-meta">
+              <h3>Alinhamento com place-items, place-content e place-self</h3>
+              <p class="channel-name">UI Masters</p>
+              <p class="video-stats">1,9 mil visualizações • Há 1 mês</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="thumb thumb-12"><span class="thumb-label">Responsivo</span><span class="duration">27:05</span></div>
+          <div class="video-info">
+            <div class="channel-avatar">DI</div>
+            <div class="video-meta">
+              <h3>Construindo Layouts Responsivos Modernos</h3>
+              <p class="channel-name">DIO</p>
+              <p class="video-stats">6,1 mil visualizações • Há 2 meses</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
